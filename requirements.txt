@@ -1,0 +1,16 @@
+# Manipulation de données
+numpy
+pandas
+
+# Visualisation
+matplotlib
+seaborn
+
+# Machine Learning (SVM, PCA, métriques, GridSearch)
+scikit-learn
+
+# Deep Learning (MLP PyTorch)
+torch
+
+# Sauvegarde / utilitaires
+joblib

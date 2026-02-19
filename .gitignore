@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environnements
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Data (ne pas versionner si volumineux)
+data/
+*.zip
+*.csv
+
+# Modèles / artefacts
+models/
+*.pt
+*.pth
+*.joblib
+
+# Sorties
+outputs/
+figures/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
